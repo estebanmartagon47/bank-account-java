@@ -41,5 +41,6 @@ public class TestBanco {
         // Consultar saldo final
         cuentaAntonio.mostrarSaldo();
         cuentaBeatriz.mostrarSaldo();
+     // Commit temporal para cerrar issues #2 y #3
     }
 }
