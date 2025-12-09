@@ -9,7 +9,7 @@ public class Cliente {
     private String direccion;
 
     /**
-     * Constructor de Cliente.
+     * Constructor  Cliente.
      * @param dni DNI del cliente
      * @param nombre Nombre del cliente
      * @param direccion Dirección del cliente
