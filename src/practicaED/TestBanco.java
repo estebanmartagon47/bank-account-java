@@ -21,7 +21,7 @@ public class TestBanco {
         // Beatriz transfiere 50€ a Antonio
         cuentaBeatriz.transferir(cuentaAntonio, 50);
 
-        // Consultar saldo tras la transferencia
+        // Consultar saldo tras transferencia
         cuentaAntonio.mostrarSaldo();
         cuentaBeatriz.mostrarSaldo();
 

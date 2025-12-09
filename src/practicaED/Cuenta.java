@@ -53,7 +53,7 @@ public class Cuenta {
     }
 
     /**
-     * Transfiere una cantidad a otra cuenta.
+     * Transfiere  cantidad a otra cuenta.
      * @param destino Cuenta destino
      * @param cantidad Cantidad a transferir
      */
