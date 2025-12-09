@@ -1,1 +1,1 @@
-typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"practicaED","l":"Cuenta"}];updateSearchResults();
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"practicaED","l":"Cliente"},{"p":"practicaED","l":"Cuenta"},{"p":"practicaED","l":"TestBanco"}];updateSearchResults();
