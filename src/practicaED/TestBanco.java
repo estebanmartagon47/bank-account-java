@@ -1,7 +1,11 @@
 package practicaED;
 
+/**
+ * Programa de prueba del Banco Java.
+ */
 public class TestBanco {
     public static void main(String[] args) {
+
         // Crear clientes
         Cliente antonio = new Cliente("123456789Z", "Antonio Alonso", "Av. Pueblo Saharaui, s/n");
         Cliente beatriz = new Cliente("987654321A", "Beatriz Benítez", "Calle Sol, 4");
@@ -10,29 +14,31 @@ public class TestBanco {
         Cuenta cuentaAntonio = new Cuenta(48151, 100, antonio);
         Cuenta cuentaBeatriz = new Cuenta(62342, 100, beatriz);
 
-        // Mostrar saldos iniciales
+        // Consultar saldo inicial
         cuentaAntonio.mostrarSaldo();
         cuentaBeatriz.mostrarSaldo();
 
         // Beatriz transfiere 50€ a Antonio
         cuentaBeatriz.transferir(cuentaAntonio, 50);
 
-        // Mostrar saldos después de la transferencia
+        // Consultar saldo tras la transferencia
         cuentaAntonio.mostrarSaldo();
         cuentaBeatriz.mostrarSaldo();
 
-        // Antonio gana 100€ y Beatriz paga 30€ a Hacienda
+        // Antonio gana 100€ en una rifa
         cuentaAntonio.ingresar(100);
+
+        // Beatriz paga 30€ a Hacienda
         cuentaBeatriz.retirar(30);
 
-        // Mostrar saldos
+        // Consultar saldo tras ingresos y retiros
         cuentaAntonio.mostrarSaldo();
         cuentaBeatriz.mostrarSaldo();
 
-        // Antonio devuelve los 50€ a Beatriz
+        // Antonio devuelve 50€ a Beatriz
         cuentaAntonio.transferir(cuentaBeatriz, 50);
 
-        // Mostrar saldos finales
+        // Consultar saldo final
         cuentaAntonio.mostrarSaldo();
         cuentaBeatriz.mostrarSaldo();
     }
